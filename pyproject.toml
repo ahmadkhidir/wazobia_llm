@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wazobia_llm"
+version = "0.1.0"
+description = ''
+requires-python = ">=3.12"
+authors = [
+  { name = "Ahmad A. Khidir", email = "khidirahmad05@gmail.com" },
+]
+dependencies = [
+  "ipykernel",
+]
+
+[tool.hatch.envs.types]
+extra-dependencies = [
+  "mypy>=1.0.0",
+]
